@@ -1,0 +1,91 @@
+name: "Research, Education & Community Collaboration Proposal"
+description: "Propose a research collaboration, tutorial, Open Hardware demo, paper spotlight, roundtable, or cross-disciplinary idea (~500 words max)."
+title: "[Proposal]: <Concise descriptive title>"
+labels: ["collaboration-proposal", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Welcome to Open Neuromorphic Collaboration Proposals
+        - **Public visibility:** GitHub Issues are public. Do **not** post confidential pre-publication manuscripts, NDA-covered hardware specs, or proprietary IP. For private or pre-publication questions, email `openneuromorphic+contact@gmail.com`.
+        - **Keep it brief:** Aim for **~500 words total** (plus up to 1 optional diagram or screenshot).
+        - **Multi-track routing:** Not just papers. Triage stewards route proposals to the best-fit ONM team (ONR / Research, Education, Social Media, Events & Showcase, or Directories & Infrastructure).
+
+  - type: dropdown
+    id: track_choice
+    attributes:
+      label: "1. Track & Primary Goal"
+      description: "Pick the closest starting track; stewards can adjust routing during triage."
+      options:
+        - "Research Collaboration / Experiment / Replication"
+        - "Algorithm Testing / Benchmarking / Hardware Access"
+        - "Open Hardware or FPGA Showcase Demo / Tutorial (15-45 min video or workshop)"
+        - "Educational Resource, Course, or Beginner Tutorial (Non-ONR Education Track)"
+        - "Social Media Spotlight / Research Explainer Idea (Media Track)"
+        - "Live Presentation, Student Talk, Workshop, or Round Table (Events Track)"
+        - "Ontology / Taxonomy / Meta-Neuromorphic / Open Infrastructure"
+        - "Artifact Feedback / Future ONR Paper-Track Inquiry (Public Abstract Only)"
+        - "Other / Unsure (Triage will route)"
+    validations:
+      required: true
+
+  - type: input
+    id: discord_thread_url
+    attributes:
+      label: "2. Related Discord Thread Link (Optional)"
+      description: "If you already discussed this in `#research-collaborations` or another ONM channel, paste the link here."
+      placeholder: "https://discord.com/channels/..."
+    validations:
+      required: false
+
+  - type: textarea
+    id: goal
+    attributes:
+      label: "3. The Goal / Core Question"
+      description: "State what you want to explore, build, test, or teach in plain language (~100 words)."
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: "4. Context & Existing Landscape"
+      description: "What exists today, and what open question, gap, or blind spot motivates this? Contributions across biology, physics, hardware, benchmarks, taxonomy, replications, null results, and education are all welcome."
+    validations:
+      required: true
+
+  - type: textarea
+    id: approach
+    attributes:
+      label: "5. Proposed Approach, Format & Timeline"
+      description: "Outline your hypothesis, experiment plan, tutorial outline, demo workflow, or discussion format (~150 words)."
+    validations:
+      required: true
+
+  - type: textarea
+    id: value
+    attributes:
+      label: "6. Community Value & Beneficiaries"
+      description: "Who benefits (for example: researchers, students, beginners, FPGA builders, neuroscientists, or medical/industry practitioners)?"
+    validations:
+      required: true
+
+  - type: textarea
+    id: ask_artifacts
+    attributes:
+      label: "7. Specific Ask & Available Artifacts"
+      description: "What support are you looking for, plus links to public repos, CC BY preprints, notebooks, schematics, reading lists, or up to 1 diagram/screenshot."
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: "8. Openness & Confidentiality Confirmation"
+      options:
+        - label: "I confirm this submission contains no confidential pre-publication manuscript or NDA/proprietary IP."
+          required: true
+        - label: "I am willing to share any ONM-hosted outputs (tutorials, videos, shared repos) under ONM's Open Definition (https://open-neuromorphic.org/about/governance/open-definition/)."
+          required: true
+        - label: "I agree to follow the ONM Code of Conduct (https://open-neuromorphic.org/code-of-conduct/)."
+          required: true

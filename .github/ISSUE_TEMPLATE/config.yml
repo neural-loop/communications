@@ -1,2 +1,14 @@
 blank_issues_enabled: false
-contact_links: []
+contact_links:
+  - name: "Casual Idea / Quick Feedback (Discord)"
+    url: https://discord.gg/hUygPUdD8E
+    about: "Post early ideas, find collaborators, or ask quick questions in #research-collaborations (or #research) on Discord."
+  - name: "Add Hardware to ONM Guide"
+    url: https://github.com/open-neuromorphic/open-neuromorphic.github.io/issues/new?template=new-hardware.yml
+    about: "Propose a new chip, board, or neuromorphic hardware entry for the website Hardware Guide."
+  - name: "Add Software Tool to ONM Guide"
+    url: https://github.com/open-neuromorphic/open-neuromorphic.github.io/issues/new?template=new-software.yml
+    about: "Propose a new simulator, SNN framework, compiler, benchmark, or tool for the Software Guide."
+  - name: "Formal Long-Term Initiative / Governance PR"
+    url: https://open-neuromorphic.org/about/governance/submission-instructions/
+    about: "Instructions for proposing a formal ONM initiative or governance policy update."

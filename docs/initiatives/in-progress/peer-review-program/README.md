@@ -1,4 +1,6 @@
-# 😎 Initiative Plan: ONM Community Peer Review Program
+# Initiative Plan: ONM Community Peer Review Program
+
+> **2026 ONR 2.0 Update:** This June 2025 draft reflects the original OpenReview pilot plan. Open Neuromorphic Research (ONR) has since evolved beyond OpenReview into open-license discovery, weekly Research Shorts, open hardware and FPGA collaboration, and convergence infrastructure. For current workflows and active tracking, see the [ONR Hub](https://open-neuromorphic.org/neuromorphic-computing/research/), [Collaborate & Pitch](https://open-neuromorphic.org/neuromorphic-computing/research/collaborate/), [Issue #131](https://github.com/open-neuromorphic/communications/issues/131), and [Issue #160](https://github.com/open-neuromorphic/communications/issues/160).
 
 **Accountable Voting Member:** @DRosen766
 
@@ -67,7 +69,9 @@ _Hypothesis:_ We believe that a structured peer review process will increase the
 
 - [GitHub Issue](https://github.com/open-neuromorphic/communications/issues/65)
 - [Docs or Files](https://github.com/open-neuromorphic/communications/tree/main/docs/initiatives)
-- [OpenReview Venue](https://openreview.net/group?id=ONR)
-- [Submitter Guide](https://open-neuromorphic.org/neuromorphic-computing/research/guide/submitter-guide/)
-- [Reviewer Guide](https://open-neuromorphic.org/neuromorphic-computing/research/guide/reviewer-guide/)
-- [Reviewer Criteria](https://open-neuromorphic.org/neuromorphic-computing/research/guide/review-criteria/)
+- [ONR Hub](https://open-neuromorphic.org/neuromorphic-computing/research/)
+- [Collaborate & Pitch](https://open-neuromorphic.org/neuromorphic-computing/research/collaborate/)
+- [Reviewing & Triage Stewards](https://open-neuromorphic.org/neuromorphic-computing/research/reviewing/)
+- [Review Criteria & Progressive Rubrics](https://open-neuromorphic.org/neuromorphic-computing/research/criteria/)
+- [ONR 2.0 Tracking (#131)](https://github.com/open-neuromorphic/communications/issues/131)
+- [Collaboration Intake (#160)](https://github.com/open-neuromorphic/communications/issues/160)
